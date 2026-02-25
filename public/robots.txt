@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://freelance-rate-calculator.vercel.app/sitemap.xml
+Sitemap: https://larrys-world.github.io/investment-calculator/sitemap.xml

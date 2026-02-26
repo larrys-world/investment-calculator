@@ -1,6 +1,7 @@
 import InvestmentCalculator from '@/components/InvestmentCalculator'
 import type { Metadata } from 'next'
 import dynamic from 'next/dynamic'
+import RelatedTools from './RelatedTools'
 
 // Dynamically import monetization to avoid SSR issues
 const MonetizationWrapper = dynamic(
@@ -53,6 +54,8 @@ export default function Home() {
           </header>
 
           <InvestmentCalculator />
+
+          <RelatedTools currentTool="investment-calculator" className="mt-8" />
 
           <section className="mt-12 prose prose-lg max-w-4xl mx-auto">
             <h2>How to Use This Investment Calculator</h2>
